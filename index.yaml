@@ -17507,6 +17507,27 @@ entries:
     version: 2.2.9
   jupyter-tensorflow:
   - apiVersion: v2
+    created: "2026-12-01T13:55:27.445296405Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python and the deep-learning framework TensorFlow.
+    digest: cc0b93b87957a4917d90aef3983eea593edd265f4bd2bb1d9bbf18ffd8a13911
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-tensorflow
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-tensorflow-2.6.0/jupyter-tensorflow-2.6.0.tgz
+    version: 2.6.0
+  - apiVersion: v2
     created: "2026-11-27T10:55:01.881303977Z"
     dependencies:
     - name: library-chart
@@ -20552,6 +20573,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-tensorflow-1.10.4/jupyter-tensorflow-1.10.4.tgz
     version: 1.10.4
   jupyter-tensorflow-gpu:
+  - apiVersion: v2
+    created: "2026-12-01T13:55:27.61596923Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python and the deep-learning framework TensorFlow,
+      with GPU support.
+    digest: 1755bc165da62c15020803690e2696cd469e5cbb780f00e363c78da62db7f8c0
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-tensorflow-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-tensorflow-gpu-2.6.0/jupyter-tensorflow-gpu-2.6.0.tgz
+    version: 2.6.0
   - apiVersion: v2
     created: "2026-11-27T10:55:02.036854244Z"
     dependencies:
@@ -52487,6 +52530,27 @@ entries:
     version: 1.8.6
   vscode-tensorflow:
   - apiVersion: v2
+    created: "2026-12-01T13:55:27.790010854Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCode IDE with Python and the deep-learning framework TensorFlow.
+    digest: 1a4c6c0aec5ad9fba6cfd234ac0cbaa4da377c62e96b095e08634d17e8ceb068
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-tensorflow
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-2.7.0/vscode-tensorflow-2.7.0.tgz
+    version: 2.7.0
+  - apiVersion: v2
     created: "2026-11-27T10:55:04.621017107Z"
     dependencies:
     - name: library-chart
@@ -55532,6 +55596,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-1.8.6/vscode-tensorflow-1.8.6.tgz
     version: 1.8.6
   vscode-tensorflow-gpu:
+  - apiVersion: v2
+    created: "2026-12-01T13:55:27.968592146Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCode IDE with Python and the deep-learning framework TensorFlow,
+      with GPU support.
+    digest: 3851b973c5270a54e32fe624130519836d9d691b0c5ac066fba202e27b9e9779
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-tensorflow-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-gpu-2.7.0/vscode-tensorflow-gpu-2.7.0.tgz
+    version: 2.7.0
   - apiVersion: v2
     created: "2026-11-27T10:55:04.879389144Z"
     dependencies:
@@ -58722,4 +58808,4 @@ entries:
     urls:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-gpu-1.8.6/vscode-tensorflow-gpu-1.8.6.tgz
     version: 1.8.6
-generated: "2026-11-27T10:55:04.883842921Z"
+generated: "2026-12-01T13:55:27.972279933Z"
