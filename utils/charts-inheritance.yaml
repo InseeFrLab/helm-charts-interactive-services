@@ -5,10 +5,6 @@ jupyter-python:
     description: The JupyterLab IDE with Python and the deep-learning framework PyTorch.
   jupyter-pytorch-gpu:
     description: The JupyterLab IDE with Python and the deep-learning framework PyTorch, with GPU support.
-  jupyter-tensorflow:
-    description: The JupyterLab IDE with Python and the deep-learning framework TensorFlow.
-  jupyter-tensorflow-gpu:
-    description: The JupyterLab IDE with Python and the deep-learning framework TensorFlow, with GPU support.
   jupyter-r-python-julia:
     description: The JupyterLab IDE with Python, R, Julia, and a collection of standard data science packages
     images:
@@ -33,10 +29,6 @@ vscode-python:
     description: The VSCode IDE with Python and the deep-learning framework PyTorch.
   vscode-pytorch-gpu:
     description: The VSCode IDE with Python and the deep-learning framework PyTorch, with GPU support.
-  vscode-tensorflow:
-    description: The VSCode IDE with Python and the deep-learning framework TensorFlow.
-  vscode-tensorflow-gpu:
-    description: The VSCode IDE with Python and the deep-learning framework TensorFlow, with GPU support.
   vscode-r-python-julia:
     description: The VSCode IDE with minimal installations of R, Python and Julia.
     images:
