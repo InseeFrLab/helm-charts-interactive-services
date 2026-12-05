@@ -38,6 +38,7 @@ Following, you will find a list of all the schemas used in this repository. You 
 |[ide/extraenv.json](#extraenvjson)|User-defined extra environment variables|
 |[aiAssistant.json](#aiassistantjson)|Configuration of an AI Assistant|
 |[certificates.json](#certificatesjson)|Certificates|
+|ingress-annotations.json|Ingress annotations|
 |[network-policy.json](#networkpolicyjson)|Network Policy|
 |[nodeSelector-gpu.json](#nodeselector-gpujson)|Node Selector|
 |nodeSelector.json|Node Selector|
