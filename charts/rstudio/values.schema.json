@@ -810,31 +810,17 @@
         },
         "annotations": {
           "description": "Ingress annotations",
-          "type": "array",
-          "default": [],
+          "type": "object",
+          "default": {},
           "x-onyxia": {
             "hidden": true,
             "overwriteSchemaWith": "ingress-annotations.json"
           },
-          "items": {
-            "type": "object",
-            "properties": {
-              "name": {
-                "description": "Annotation key, optionally with a prefix (e.g. kubernetes.io/tls-acme)",
-                "type": "string",
-                "default": "",
-                "pattern": "^$|^([A-Za-z0-9]([-A-Za-z0-9]*[A-Za-z0-9])?(\\.[A-Za-z0-9]([-A-Za-z0-9]*[A-Za-z0-9])?)*/)?[A-Za-z0-9]([-A-Za-z0-9_.]*[A-Za-z0-9])?$"
-              },
-              "value": {
-                "description": "Annotation value",
-                "type": "string",
-                "default": ""
-              }
-            },
-            "required": [
-              "name",
-              "value"
-            ]
+          "additionalProperties": {
+            "type": "string"
+          },
+          "propertyNames": {
+            "pattern": "^([A-Za-z0-9]([-A-Za-z0-9]*[A-Za-z0-9])?(\\.[A-Za-z0-9]([-A-Za-z0-9]*[A-Za-z0-9])?)*/)?[A-Za-z0-9]([-A-Za-z0-9_.]*[A-Za-z0-9])?$"
           }
         },
         "useCertManager": {
