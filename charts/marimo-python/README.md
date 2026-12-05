@@ -49,7 +49,7 @@ Marimo reactive Python notebook with Python, and a collection of standard data s
 | global.suspend | bool | `false` |  |
 | hive.secretName | string | `""` |  |
 | imagePullSecrets | list | `[]` |  |
-| ingress.annotations | list | `[]` |  |
+| ingress.annotations | object | `{}` |  |
 | ingress.certManagerClusterIssuer | string | `""` |  |
 | ingress.enabled | bool | `false` |  |
 | ingress.hostname | string | `"chart-example.local"` |  |

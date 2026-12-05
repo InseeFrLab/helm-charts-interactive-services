@@ -808,6 +808,18 @@
             "overwriteDefaultWith": "{{k8s.ingressClassName}}"
           }
         },
+        "annotations": {
+          "description": "Ingress annotations",
+          "type": "object",
+          "default": {},
+          "x-onyxia": {
+            "hidden": true,
+            "overwriteSchemaWith": "ingress-annotations.json"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
         "useCertManager": {
           "type": "boolean",
           "description": "Whether CertManager should be used to generate a certificate",

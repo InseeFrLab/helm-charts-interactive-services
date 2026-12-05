@@ -137,7 +137,7 @@ networking:
 ingress:
   enabled: false
   tls: true
-  annotations: []
+  annotations: {}
     # kubernetes.io/tls-acme: "true"
   hostname: chart-example.local
   userHostname: chart-example-user.local

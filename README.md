@@ -38,6 +38,7 @@ Following, you will find a list of all the schemas used in this repository. You 
 |[ide/extraenv.json](#extraenvjson)|User-defined extra environment variables|
 |[aiAssistant.json](#aiassistantjson)|Configuration of an AI Assistant|
 |[certificates.json](#certificatesjson)|Certificates|
+|[ingress-annotations.json](#ingress-annotationsjson)|Ingress annotations|
 |[network-policy.json](#networkpolicyjson)|Network Policy|
 |[nodeSelector-gpu.json](#nodeselector-gpujson)|Node Selector|
 |nodeSelector.json|Node Selector|
@@ -453,6 +454,36 @@ In the following example, we enforce the use of a specific CA certificate, encod
         "pathToCaBundle": {
             "type": "string",
             "const": "/usr/local/share/ca-certificates/",
+            "x-onyxia": {
+                "hidden": true
+            }
+        }
+    }
+}
+```
+
+### ingress-annotations.json
+
+This schema is used to configure the annotations applied to your service's ingress resources.
+
+Annotations are key/value pairs attached to the generated Ingress objects (for instance, ingress controller tuning options). They are empty and hidden from the user by default.
+
+In the following example, a rate-limiting annotation is enforced on all ingresses and hidden from the user, while any other annotation can still be set as a plain string.
+
+```json
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Ingress annotations",
+    "description": "Annotations applied to your service's ingress",
+    "type": "object",
+    "additionalProperties": {
+        "type": "string"
+    },
+    "properties": {
+        "nginx.ingress.kubernetes.io/limit-rps": {
+            "type": "string",
+            "description": "Limit rate of incoming requests (requests/second)",
+            "const": "10",
             "x-onyxia": {
                 "hidden": true
             }
