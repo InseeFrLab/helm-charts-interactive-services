@@ -10,7 +10,7 @@ sources:
 - https://github.com/InseeFrLab/images-datascience
 - https://github.com/InseeFrLab/helm-charts-interactive-services
 type: application
-version: 2.6.10
+version: 2.6.11
 dependencies:
 - name: library-chart
   version: 2.1.12
