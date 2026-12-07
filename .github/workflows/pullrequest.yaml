@@ -108,6 +108,6 @@ jobs:
         run: |
           echo "Changed chart folders:"
           echo "${{ matrix.charts }}"
-          helm plugin install https://github.com/helm-unittest/helm-unittest.git
+          helm plugin install https://github.com/helm-unittest/helm-unittest.git --verify=false
           helm dependency update charts/${{ matrix.charts }}
           helm unittest charts/${{ matrix.charts }} -f ../../tests/*.yaml
