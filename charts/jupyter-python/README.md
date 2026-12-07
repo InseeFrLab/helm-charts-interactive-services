@@ -1,6 +1,6 @@
 # jupyter-python
 
-![Version: 2.5.10](https://img.shields.io/badge/Version-2.5.10-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 2.5.11](https://img.shields.io/badge/Version-2.5.11-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 The JupyterLab IDE with Python and a collection of standard data science packages.
 
