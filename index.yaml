@@ -3699,6 +3699,28 @@ entries:
     version: 1.21.2
   jupyter-python:
   - apiVersion: v2
+    created: "2026-12-07T15:51:06.552761039Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python and a collection of standard data
+      science packages.
+    digest: 5fe33f10ff28ded546a56c5803c7d4e27493691186087afbdc856aa7dafb7d6a
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-python
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-python-2.5.11/jupyter-python-2.5.11.tgz
+    version: 2.5.11
+  - apiVersion: v2
     created: "2026-11-27T10:55:01.048230728Z"
     dependencies:
     - name: library-chart
@@ -6889,6 +6911,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-python-1.10.4/jupyter-python-1.10.4.tgz
     version: 1.10.4
   jupyter-python-gpu:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:06.837177964Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python, and a collection of standard data
+      science packages, with GPU support.
+    digest: f195c8f0ef969ed22c2cef9217303d82df1dcd76927fd3303f9bed01521635b4
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-python-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-python-gpu-2.5.11/jupyter-python-gpu-2.5.11.tgz
+    version: 2.5.11
   - apiVersion: v2
     created: "2026-11-27T10:55:01.254535807Z"
     dependencies:
@@ -10081,6 +10125,27 @@ entries:
     version: 1.10.4
   jupyter-pytorch:
   - apiVersion: v2
+    created: "2026-12-07T15:51:07.097905323Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python and the deep-learning framework PyTorch.
+    digest: 13f84a07c6792e2b0f0a5098bf20895958dac2f57225628d023999fe8f2d9375
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-pytorch
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-pytorch-2.5.11/jupyter-pytorch-2.5.11.tgz
+    version: 2.5.11
+  - apiVersion: v2
     created: "2026-11-27T10:55:01.403027152Z"
     dependencies:
     - name: library-chart
@@ -13126,6 +13191,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-pytorch-1.10.4/jupyter-pytorch-1.10.4.tgz
     version: 1.10.4
   jupyter-pytorch-gpu:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:07.367367043Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python and the deep-learning framework PyTorch,
+      with GPU support.
+    digest: 445c17be588a8a53dc46b679dd791b5a13854fbc82211466bd6497a8a573c892
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-pytorch-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-pytorch-gpu-2.5.11/jupyter-pytorch-gpu-2.5.11.tgz
+    version: 2.5.11
   - apiVersion: v2
     created: "2026-11-27T10:55:01.557648467Z"
     dependencies:
@@ -16317,6 +16404,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-pytorch-gpu-1.10.4/jupyter-pytorch-gpu-1.10.4.tgz
     version: 1.10.4
   jupyter-r-python-julia:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:07.599834841Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The JupyterLab IDE with Python, R, Julia, and a collection of standard
+      data science packages
+    digest: 6e396efd765287c89f9c36ec19f76745e028d8d8538d2c2aeab6cae87db72fa5
+    home: https://jupyter.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/jupyter.png
+    keywords:
+    - Jupyter
+    - Python
+    name: jupyter-r-python-julia
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/jupyter-r-python-julia-2.5.11/jupyter-r-python-julia-2.5.11.tgz
+    version: 2.5.11
   - apiVersion: v2
     created: "2026-11-27T10:55:01.700520076Z"
     dependencies:
@@ -24791,6 +24900,27 @@ entries:
     version: 0.1.0
   rstudio:
   - apiVersion: v2
+    created: "2026-12-07T15:51:07.851873945Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with a collection of standard data science packages.
+    digest: 1a2cab875ab7fe3d79bb975ad0172e18abb7a4c9f4732f1dad31f5cf74b4e1df
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-2.5.14/rstudio-2.5.14.tgz
+    version: 2.5.14
+  - apiVersion: v2
     created: "2026-11-27T10:55:02.391526031Z"
     dependencies:
     - name: library-chart
@@ -27248,6 +27378,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-1.11.3/rstudio-1.11.3.tgz
     version: 1.11.3
   rstudio-gpu:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:08.057818195Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with a collection of standard data science packages,
+      with GPU support.
+    digest: a9b723b65cdd89bf38d372e0be5b31dd5274520037fc948e37ea54e7ff40d3ba
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-gpu-2.5.14/rstudio-gpu-2.5.14.tgz
+    version: 2.5.14
   - apiVersion: v2
     created: "2026-11-27T10:55:02.572879372Z"
     dependencies:
@@ -29823,6 +29975,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-gpu-1.11.3/rstudio-gpu-1.11.3.tgz
     version: 1.11.3
   rstudio-r-python-julia:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:08.347127514Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with Python, R, Julia, and a collection of standard
+      data science packages
+    digest: 17582b6225897e09d7d4dbd3c972c2bf01a3dd1b9e269326e373460002640069
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio-r-python-julia
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-r-python-julia-2.5.14/rstudio-r-python-julia-2.5.14.tgz
+    version: 2.5.14
   - apiVersion: v2
     created: "2026-11-27T10:55:02.722922901Z"
     dependencies:
@@ -36865,6 +37039,28 @@ entries:
     version: 1.0.0
   vscode-python:
   - apiVersion: v2
+    created: "2026-12-07T15:51:08.601453368Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The Visual Studio Code IDE with Python, Julia, and a collection of
+      standard data science packages.
+    digest: 1cd71c5c0c776ee5c82f928b5261513d1bd5d26bd52025740d3ed6c628b1f8b0
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-python
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-python-2.6.11/vscode-python-2.6.11.tgz
+    version: 2.6.11
+  - apiVersion: v2
     created: "2026-11-27T10:55:03.197294607Z"
     dependencies:
     - name: library-chart
@@ -40055,6 +40251,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-python-1.8.6/vscode-python-1.8.6.tgz
     version: 1.8.6
   vscode-python-gpu:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:08.83059367Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCOde IDE with Python, Julia, and a collection of standard data
+      science packages, with GPU support.
+    digest: f32e48235fe610de88a33f2bdb1f9cd175443e4475273cc00729860b1b73f07e
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-python-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-python-gpu-2.6.11/vscode-python-gpu-2.6.11.tgz
+    version: 2.6.11
   - apiVersion: v2
     created: "2026-11-27T10:55:03.369535894Z"
     dependencies:
@@ -43247,6 +43465,27 @@ entries:
     version: 1.8.6
   vscode-pytorch:
   - apiVersion: v2
+    created: "2026-12-07T15:51:09.134905379Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCode IDE with Python and the deep-learning framework PyTorch.
+    digest: 36a53662ca5d92c568c27362aab5fc7aa104bd4876ccb82a0faf2c4f982cd91e
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-pytorch
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-pytorch-2.6.11/vscode-pytorch-2.6.11.tgz
+    version: 2.6.11
+  - apiVersion: v2
     created: "2026-11-27T10:55:03.716861993Z"
     dependencies:
     - name: library-chart
@@ -46292,6 +46531,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-pytorch-1.8.6/vscode-pytorch-1.8.6.tgz
     version: 1.8.6
   vscode-pytorch-gpu:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:09.41863568Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCode IDE with Python and the deep-learning framework PyTorch,
+      with GPU support.
+    digest: ee26aa068a69b7837d2dd26a7b676f6e1780c76a8e99fae68a82c076eddf4abe
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-pytorch-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-pytorch-gpu-2.6.11/vscode-pytorch-gpu-2.6.11.tgz
+    version: 2.6.11
   - apiVersion: v2
     created: "2026-11-27T10:55:03.990190149Z"
     dependencies:
@@ -49483,6 +49744,27 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-pytorch-gpu-1.8.6/vscode-pytorch-gpu-1.8.6.tgz
     version: 1.8.6
   vscode-r-python-julia:
+  - apiVersion: v2
+    created: "2026-12-07T15:51:09.622599529Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The VSCode IDE with minimal installations of R, Python and Julia.
+    digest: 0af377a8924f987bd8a0ef42108cd3df17e0925e541f0ea9f6119bf2040dd00c
+    home: https://code.visualstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/vscode.png
+    keywords:
+    - VSCode
+    - Python
+    name: vscode-r-python-julia
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-r-python-julia-2.6.11/vscode-r-python-julia-2.6.11.tgz
+    version: 2.6.11
   - apiVersion: v2
     created: "2026-11-27T10:55:04.327385359Z"
     dependencies:
@@ -58808,4 +59090,4 @@ entries:
     urls:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-gpu-1.8.6/vscode-tensorflow-gpu-1.8.6.tgz
     version: 1.8.6
-generated: "2026-12-01T13:55:27.972279933Z"
+generated: "2026-12-07T15:51:09.629847166Z"
