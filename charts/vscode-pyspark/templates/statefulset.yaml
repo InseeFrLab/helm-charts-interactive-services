@@ -361,12 +361,12 @@ spec:
             {{- end }}
             {{- if (.Values.spark).default }}
             - name: config-files
-              mountPath: /usr/local/lib/spark/conf/spark-defaults.conf
+              mountPath: /opt/spark/conf/spark-defaults.conf
               subPath: spark/spark-defaults.conf
             {{- end }}
             {{- if and (.Values.spark.default) (.Values.repository.mavenRepository) }}
             - name: config-files
-              mountPath: /usr/local/lib/spark/conf/ivysettings.xml
+              mountPath: /opt/spark/conf/ivysettings.xml
               subPath: ivysettings/ivysettings.xml
             {{- end }}
             {{- if (.Values.discovery).hive }}
