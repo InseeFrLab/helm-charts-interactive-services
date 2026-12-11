@@ -20,6 +20,7 @@ security:
     ip: 0.0.0.0/0
 init:
   standardInitPath: /opt/onyxia-init.sh
+  extraArgs: /init
   regionInit: ''
   personalInit: ''
   personalInitArgs: ''
