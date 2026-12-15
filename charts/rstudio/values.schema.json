@@ -195,6 +195,21 @@
         "overwriteSchemaWith": "ide/init.json"
       },
       "properties": {
+        "standardInitPath": {
+          "title": "Path to the standard init script",
+          "description": "Path to the initialization script executed at container start",
+          "type": "string",
+          "default": "/opt/onyxia-init.sh",
+          "x-onyxia": {
+            "hidden": true
+          }
+        },
+        "extraArgs": {
+          "title": "Arguments passed to the init script",
+          "description": "Arguments passed to the standard init script, e.g. /init, or a rootless rserver launch command such as /usr/lib/rstudio-server/bin/rserver --server-daemonize=0 --auth-none=0 --server-user=onyxia",
+          "type": "string",
+          "default": "/init"
+        },
         "regionInit": {
           "type": "string",
           "description": "region initialization script",
