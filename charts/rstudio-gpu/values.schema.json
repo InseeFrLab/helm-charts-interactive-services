@@ -209,6 +209,24 @@
         "overwriteSchemaWith": "ide/init.json"
       },
       "properties": {
+        "standardInitPath": {
+          "title": "Path to the standard init script",
+          "description": "",
+          "type": "string",
+          "default": "/opt/onyxia-init.sh",
+          "x-onyxia": {
+            "hidden": true
+          }
+        },
+        "extraArgs": {
+          "title": "Arguments passed to the init script",
+          "description": "",
+          "type": "string",
+          "default": "/init",
+          "x-onyxia": {
+            "hidden": true
+          }
+        },
         "regionInit": {
           "type": "string",
           "description": "region initialization script",
