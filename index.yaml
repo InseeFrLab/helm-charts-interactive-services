@@ -24924,6 +24924,27 @@ entries:
     version: 0.1.0
   rstudio:
   - apiVersion: v2
+    created: "2026-12-29T14:14:49.064767159Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with a collection of standard data science packages.
+    digest: 66102689cd5e408dfae5d81cf2ab1ac5ef2c94d4c78d1113a9468c6d7f2320e7
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-2.6.2/rstudio-2.6.2.tgz
+    version: 2.6.2
+  - apiVersion: v2
     created: "2026-12-15T13:09:15.606984368Z"
     dependencies:
     - name: library-chart
@@ -27444,6 +27465,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-1.11.3/rstudio-1.11.3.tgz
     version: 1.11.3
   rstudio-gpu:
+  - apiVersion: v2
+    created: "2026-12-29T14:14:49.286076343Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with a collection of standard data science packages,
+      with GPU support.
+    digest: 61d881ca6c748263f884edc8e799395fb7c36117f311a13a6a4349c340606866
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio-gpu
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-gpu-2.6.2/rstudio-gpu-2.6.2.tgz
+    version: 2.6.2
   - apiVersion: v2
     created: "2026-12-15T13:09:15.81016187Z"
     dependencies:
@@ -30085,6 +30128,28 @@ entries:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-gpu-1.11.3/rstudio-gpu-1.11.3.tgz
     version: 1.11.3
   rstudio-r-python-julia:
+  - apiVersion: v2
+    created: "2026-12-29T14:14:49.523691312Z"
+    dependencies:
+    - name: library-chart
+      repository: https://inseefrlab.github.io/helm-charts-interactive-services
+      version: 2.1.12
+    description: The RStudio IDE with Python, R, Julia, and a collection of standard
+      data science packages
+    digest: cedd0d7f027ee3cbf9108a6507d92f1984dbaee62a354de27f16ce0d2b4f72f7
+    home: https://www.rstudio.com/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/rstudio.png
+    keywords:
+    - RStudio
+    - R
+    name: rstudio-r-python-julia
+    sources:
+    - https://github.com/InseeFrLab/images-datascience
+    - https://github.com/InseeFrLab/helm-charts-interactive-services
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/rstudio-r-python-julia-2.6.2/rstudio-r-python-julia-2.6.2.tgz
+    version: 2.6.2
   - apiVersion: v2
     created: "2026-12-15T13:09:16.100376085Z"
     dependencies:
@@ -59268,4 +59333,4 @@ entries:
     urls:
     - https://github.com/InseeFrLab/helm-charts-interactive-services/releases/download/vscode-tensorflow-gpu-1.8.6/vscode-tensorflow-gpu-1.8.6.tgz
     version: 1.8.6
-generated: "2026-12-15T13:09:16.103447135Z"
+generated: "2026-12-29T14:14:49.527025664Z"
