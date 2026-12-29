@@ -1,6 +1,6 @@
 # rstudio
 
-![Version: 2.6.1](https://img.shields.io/badge/Version-2.6.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 2.6.2](https://img.shields.io/badge/Version-2.6.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 The RStudio IDE with a collection of standard data science packages.
 
@@ -56,7 +56,7 @@ The RStudio IDE with a collection of standard data science packages.
 | ingress.useTlsSecret | bool | `false` |  |
 | ingress.userHostname | string | `"chart-example-user.local"` |  |
 | ingress.userPath | string | `"/"` |  |
-| init.extraArgs | string | `"/init"` |  |
+| init.extraArgs | string | `"/usr/lib/rstudio-server/bin/rserver --server-daemonize=0 --auth-none=0 --auth-timeout-minutes=720 --server-user=onyxia --auth-pam-helper-path=pam-helper"` |  |
 | init.personalInit | string | `""` |  |
 | init.personalInitArgs | string | `""` |  |
 | init.regionInit | string | `""` |  |
@@ -114,9 +114,9 @@ The RStudio IDE with a collection of standard data science packages.
 | security.password | string | `"changeme"` |  |
 | securityContext | object | `{}` |  |
 | service.image.custom.enabled | bool | `false` |  |
-| service.image.custom.version | string | `"inseefrlab/onyxia-rstudio:r4.6.1"` |  |
+| service.image.custom.version | string | `"inseefrlab/onyxia-rstudio:r4.6.2"` |  |
 | service.image.pullPolicy | string | `"IfNotPresent"` |  |
-| service.image.version | string | `"inseefrlab/onyxia-rstudio:r4.6.1"` |  |
+| service.image.version | string | `"inseefrlab/onyxia-rstudio:r4.6.2"` |  |
 | service.initContainer.image | string | `"inseefrlab/onyxia-base:latest"` |  |
 | service.initContainer.pullPolicy | string | `"IfNotPresent"` |  |
 | serviceAccount.annotations | object | `{}` |  |
