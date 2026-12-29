@@ -5,11 +5,11 @@ service:
     image: inseefrlab/onyxia-base:latest
     pullPolicy: IfNotPresent
   image:
-    version: inseefrlab/onyxia-rstudio:r4.6.1-gpu
+    version: inseefrlab/onyxia-rstudio:r4.6.2-gpu
     pullPolicy: IfNotPresent
     custom:
       enabled: false
-      version: inseefrlab/onyxia-rstudio:r4.6.1-gpu
+      version: inseefrlab/onyxia-rstudio:r4.6.2-gpu
 security:
   password: changeme
   networkPolicy:
@@ -20,7 +20,8 @@ security:
     ip: 0.0.0.0/0
 init:
   standardInitPath: /opt/onyxia-init.sh
-  extraArgs: /init
+  extraArgs: /usr/lib/rstudio-server/bin/rserver --server-daemonize=0 --auth-none=0
+    --auth-timeout-minutes=720 --server-user=onyxia --auth-pam-helper-path=pam-helper
   regionInit: ''
   personalInit: ''
   personalInitArgs: ''
